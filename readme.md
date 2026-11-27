@@ -45,10 +45,6 @@
 ---
 -->
 
-## Personal
-*🧎‍♂️ Portfolio .*
-- 🦹 **[Yogi](https://yogiarifwidodo.my.id)** - **Pixel Art** Portfolio.
-
 ## Current Projects
 *⚡ Energeia The active drive behind our engineering lab.*
 - 🎥 **YoClipper** - **The Kairos (Gold Hunter).** Focus on creation; let our AI distill the golden moments and reclaim your time.
