@@ -47,15 +47,15 @@
 
 ## Current Projects
 *⚡ Energeia The active drive behind our engineering lab.*
-- 🎥 **YoClipper** - **The Kairos (Gold Hunter).** Focus on creation; let our AI distill the golden moments and reclaim your time.
-- 🧩 **YoCatetin** - **The Noesis (Intellect) of AI Finance.** Expense tracking is no longer tied to one platform (WA, TG, DC).
-- 🌠 **Yo WebP Converter** - **Morphe Engine.** Fast, offline Rust conversion. Optimize images without leaving VS Code.
 - 🛸 **[Termux AI Whatsapp Gateway Free](https://github.com/yogithesymbian/termux_wa_gateway)** Support auto reply (default 1x/day).
 - 📡 **[Yo Netwatch](https://crates.io/crates/yo_netwatch)** - **The Skopeo (Guardian).** A reactive, real-time (🦀 Rust) sentinel for your internet connection status.
 - ⏱️ **[Yo Pico Time Shield](https://github.com/yogithesymbian/yo-pico-time-shield)** • **Chronos** – Precision RTC and NTP synchronization shield for Raspberry Pi Pico.
 
 ## Legacy Projects
 *🏛️ Archaio The Themelio (Foundations) that shaped our journey.*
+- 🎥 **YoClipper** - **The Kairos (Gold Hunter).** Focus on creation; let our AI distill the golden moments and reclaim your time.
+- 🧩 **YoCatetin** - **The Noesis (Intellect) of AI Finance.** Expense tracking is no longer tied to one platform (WA, TG, DC).
+- 🌠 **Yo WebP Converter** - **Morphe Engine.** Fast, offline Rust conversion. Optimize images without leaving VS Code.
 - 🧙 **[Server Bash](https://github.com/yogithesymbian/superior-mysterious-server)** - **Chaos-Hermes.** For Agentic engineering who fear mini deployment 'untested' x 'untrusted'.
 - 🚀 **[Laraspace Fork](https://github.com/yogithesymbian/laravel-shipment-management-system)** - **Logos-Logistics.** A specialized fork of Laraspace for high-precision shipment management.
 - 🤍 **[Black Hat](https://github.com/yogithesymbian/bug-hunting-penetration-rgb-hat)** - **The Kryptos (Hidden) Kit.** A collection of deep networking and penetration testing tools.
