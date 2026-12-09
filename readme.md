@@ -47,7 +47,7 @@
 
 ## Current Projects
 *⚡ Energeia The active drive behind our engineering lab.*
-- 🛸 **[Termux AI Whatsapp Gateway Free](https://github.com/yogithesymbian/termux_wa_gateway)** Support auto reply (default 1x/day).
+- 🛸 **[Termux AI Whatsapp Gateway Free](https://github.com/yogithesymbian/termux_wa_gateway)** Support auto reply (default 1x/day) and Auto Story Posting trigger by listening chat on groups.
 - 📡 **[Yo Netwatch](https://crates.io/crates/yo_netwatch)** - **The Skopeo (Guardian).** A reactive, real-time (🦀 Rust) sentinel for your internet connection status.
 - ⏱️ **[Yo Pico Time Shield](https://github.com/yogithesymbian/yo-pico-time-shield)** • **Chronos** – Precision RTC and NTP synchronization shield for Raspberry Pi Pico.
 
