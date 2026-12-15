@@ -117,7 +117,7 @@
 </div>
 
 ---
-
+<!--
 ## 💼 Client Success Stories
 
 <div align="center">
@@ -143,6 +143,8 @@
 </table>
     
 </div>
+
+-->
 
 
 ---
